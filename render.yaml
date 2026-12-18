@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: dai-gia-pho
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: DISCORD_CLIENT_ID
+        value: "1583504206260863159"
